@@ -3,7 +3,7 @@ Summary(pl.UTF-8):	Koder/Dekoder LZMA
 Name:		lzma-sdk
 Version:	26.01
 %define	fver	%(echo %{version} | tr -d .)
-Release:	1
+Release:	2
 License:	Public Domain
 Group:		Applications/Archiving
 Source0:	https://www.7-zip.org/a/lzma%{fver}.7z
