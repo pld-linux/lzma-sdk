@@ -1,13 +1,13 @@
 Summary:	LZMA Encoder/Decoder
 Summary(pl.UTF-8):	Koder/Dekoder LZMA
 Name:		lzma-sdk
-Version:	26.01
+Version:	26.06
 %define	fver	%(echo %{version} | tr -d .)
-Release:	2
+Release:	1
 License:	Public Domain
 Group:		Applications/Archiving
-Source0:	https://www.7-zip.org/a/lzma%{fver}.7z
-# Source0-md5:	39e31718c33eb2116032fbb00535707b
+Source0:	https://github.com/ip7z/7zip/releases/download/%{version}/lzma%{fver}.7z
+# Source0-md5:	27c3f6cf3c7619d49ab09172e9058354
 URL:		https://www.7-zip.org/sdk.html
 BuildRequires:	libstdc++-devel
 BuildRequires:	libtool
@@ -141,11 +141,11 @@ rm -rf $RPM_BUILD_ROOT
 %files libs
 %defattr(644,root,root,755)
 %attr(755,root,root) %{_libdir}/liblzmasdk.so.*.*.*
-%attr(755,root,root) %ghost %{_libdir}/liblzmasdk.so.0
+%ghost %{_libdir}/liblzmasdk.so.0
 
 %files devel
 %defattr(644,root,root,755)
-%attr(755,root,root) %{_libdir}/liblzmasdk.so
+%{_libdir}/liblzmasdk.so
 %{_includedir}/lzma-sdk
 
 %files static
